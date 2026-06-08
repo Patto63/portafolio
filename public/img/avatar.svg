@@ -1,0 +1,31 @@
+<svg width="720" height="720" viewBox="0 0 720 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="110" y1="90" x2="640" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F2446"/>
+      <stop offset="0.55" stop-color="#07111F"/>
+      <stop offset="1" stop-color="#102951"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="180" y1="160" x2="560" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2F6BFF"/>
+      <stop offset="1" stop-color="#FF8A3D"/>
+    </linearGradient>
+    <filter id="glow" x="0" y="0" width="720" height="720" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0.2 0 1 0 0 0.36 0 0 1 0 0.9 0 0 0 0.3 0" result="glow"/>
+      <feBlend mode="screen" in="SourceGraphic" in2="glow"/>
+    </filter>
+  </defs>
+  <rect width="720" height="720" rx="64" fill="url(#bg)"/>
+  <circle cx="560" cy="146" r="126" fill="#FF4D5E" fill-opacity="0.14"/>
+  <circle cx="142" cy="572" r="144" fill="#2F6BFF" fill-opacity="0.16"/>
+  <circle cx="540" cy="520" r="178" fill="#FF8A3D" fill-opacity="0.1"/>
+  <g filter="url(#glow)">
+    <circle cx="360" cy="340" r="166" fill="url(#accent)" fill-opacity="0.18"/>
+    <path d="M260 482C260 421.65 303.65 372 360 372C416.35 372 460 421.65 460 482V530H260V482Z" fill="#D8E6FF" fill-opacity="0.92"/>
+    <circle cx="360" cy="300" r="82" fill="#EDF3FF" fill-opacity="0.95"/>
+    <path d="M324 286C334 271 349 262 360 262C371 262 386 271 396 286" stroke="#0F2446" stroke-width="10" stroke-linecap="round"/>
+    <path d="M332 317C342 324 349 328 360 328C371 328 378 324 388 317" stroke="#0F2446" stroke-width="10" stroke-linecap="round"/>
+    <rect x="222" y="554" width="276" height="20" rx="10" fill="#FF8A3D" fill-opacity="0.75"/>
+  </g>
+  <text x="360" y="640" text-anchor="middle" fill="#CFE0FF" font-family="Space Grotesk, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="4">PATRICIO SALAZAR</text>
+</svg>
